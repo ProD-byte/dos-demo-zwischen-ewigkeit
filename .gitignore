@@ -1,0 +1,8 @@
+dist/
+shots/
+test/
+werkzeug/pcshot.exe
+werkzeug/dos/*.exe
+werkzeug/dos/*.EXE
+werkzeug/dos/OUT.TXT
+werkzeug/*.log

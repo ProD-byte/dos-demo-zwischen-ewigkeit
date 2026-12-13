@@ -1,0 +1,17 @@
+ZWISCHEN EWIGKEIT UND NICHTS - eine Demo fuer die Dave Box
+==========================================================
+
+Eine DOS-Demo zum ganzen Lied "Zwischen Ewigkeit und Nichts" von
+ProDMusicKI (5:24 Minuten): Friedhof bei Nacht, Bluetenblaetter, goldene
+Ringe, Galaxien, Kaleidoskop, Tunnel, fliegende Polaroids und ein Baum aus
+Licht. Bild und Ton laufen im Takt.
+
+Start:      DEMO.EXE
+Beenden:    ESC
+Optionen:   DEMO -t 120      ab Sekunde 120 starten
+            DEMO -nosound    ohne Ton (Zeit vom PC-Takt)
+
+Braucht:    Pentium oder besser, VGA, Sound Blaster (BLASTER-Variable),
+            ca. 16 MB Speicher. LIED.RAW muss neben DEMO.EXE liegen.
+Technik:    VGA Mode 13h, 8-Bit-PCM 22 kHz ueber Sound-Blaster-DMA
+            (Auto-Init), Bild folgt der Abspielposition. DJGPP, CWSDPMI.
